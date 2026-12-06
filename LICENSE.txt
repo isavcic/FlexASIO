@@ -1,8 +1,18 @@
-NOTE: The license below only applies to the source code of FlexASIO itself. the
-ASIO trademark and ASIO SDK are subject to specific license terms; see
+NOTE: The license below only applies to the source code of FlexASIO itself.
+The ASIO trademark and ASIO SDK are subject to specific license terms; see
 "Steinberg ASIO Licensing Agreement" in the ASIO SDK.
 
-ASIO is a trademark and software of Steinberg Media Technologies GmbH.
+FlexASIO is built against the Steinberg ASIO SDK 2.3.4
+(ASIO-SDK_2.3.4_2025-10-15). The SDK is dual-licensed: it may be used either
+under the proprietary Steinberg ASIO SDK Licensing Agreement 2.0.5, which
+requires a copy of the agreement signed by Steinberg before publishing
+software built with the SDK, or under the GNU General Public License version
+3. The proprietary option leaves the FlexASIO source code under the MIT
+license below; the GPLv3 option would instead require distributing the
+combined work under GPLv3 terms.
+
+ASIO is a trademark of Steinberg Media Technologies GmbH, registered in
+Europe and other countries.
 
 ---
 
